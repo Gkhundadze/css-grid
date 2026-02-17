@@ -1,0 +1,58 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grid-container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    gap: 30px;
+}
+.first {
+    grid-row: 1 / 6;
+    background-color: #c0e05f;
+}
+.second {
+    background-color: #d29696;
+    grid-column: 2 / 4;
+    grid-row: 1 / 5;
+
+}
+.third {
+    background-color: #a62121;
+    grid-row: 1 / 8;
+
+}
+.fourth {
+    background-color: #347c50;
+    grid-row: 6 / -1;
+}
+.fifth {
+    background-color: #3e3ab4;
+    grid-row: span 3;
+}
+.sixth {
+    background-color: #ee2b52;
+    grid-row: span 3;
+}
+.seventh {
+    background-color: #392f2f;
+    grid-row: span 3;
+}
+.eighth {
+    background-color: #2d9ce1;
+    grid-column: 3 / -1;
+    grid-row: span 3;
+}
+.grid-item {
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 3rem;
+    color: white;
+    font-weight: bold;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
